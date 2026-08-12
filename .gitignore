@@ -1,0 +1,5 @@
+# cpp stuff
+build
+
+# macOS Stuff
+*.DS_Store
